@@ -1,0 +1,15 @@
+{
+  "network": "Monad Testnet",
+  "rpcUrl": "https://rpc.testnet.monad.xyz",
+  "contractAddress": "0x0000000000000000000000000000000000000000",
+  "chainId": 1337,
+  "currency": "MONAD",
+  "decimals": 18,
+  "explorer": "https://explorer.testnet.monad.xyz",
+  "deployment": {
+    "status": "pending",
+    "deployer": "",
+    "deployHash": "",
+    "deployTime": ""
+  }
+}
